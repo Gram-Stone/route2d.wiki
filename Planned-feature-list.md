@@ -20,6 +20,9 @@
         * Rotate
         * Reflect
         * Align
+* Rulers
+* Guidelines
+* Snapping
 * Tool database
 * Toolpath commands
     * Drilling toolpath
