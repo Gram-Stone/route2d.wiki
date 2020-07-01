@@ -25,7 +25,7 @@
 * Snapping
 * Tool database
 * Toolpath commands - Within this category, drilling and fluting essentially reduce to the problem of converting our vector representation into a series of g-code commands; they present no technical problem in themselves. Profile, pocket, and inlay toolpaths require the computation of offset polygons. Inlay toolpaths have the additional requirement that we convert all angles greater than 180 degrees into arcs with radius equal to the tool radius, but this is a minor technical problem compared to computing offset polygons.
-    * [Chen and McMains](https://mcmains.me.berkeley.edu/pubs/DAC05OffsetPolygon.pdf) describe an algorithm for computing offset polygons with winding numbers. Matthew Flatt's Tessellation via GLU can support fill-styles with a positive winding rule with slight modifications.
+    * [Chen and McMains](https://mcmains.me.berkeley.edu/pubs/DAC05OffsetPolygon.pdf) describe an algorithm for computing offset polygons with winding numbers. It appears that [glu-tessellate](https://docs.racket-lang.org/glu-tessellate/index.html) can support fill-styles with a positive winding rule with slight modifications.
     * Drilling toolpath
     * Fluting toolpath
     * Profile toolpath
