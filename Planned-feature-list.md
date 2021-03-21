@@ -43,5 +43,5 @@
 * 3d preview - 
     * Representing the material as a height map allows us to simulate the effects of a toolpath by painting with a circular monochrome brush. A typical end mill would be represented by a solid monochrome circle with radius equal to the tool radius, the tone of which would transition from light to dark (or vice versa) as the z-coordinate is adjusted. A ball-nose end mill would be represented by a monochrome radial gradient in the circle, once more with radius equal to the tool radius. These height maps come in the form of a floating-point bitmap, a struct type provided by [images/flomap](https://docs.racket-lang.org/images/flomap_title.html?q=flomap). After every drawing event, we call fmmin to find the minimum of the two heights at each point, encoding our assumption that a tool only removes material, and never adds it. For the 3d preview, we first create a [Pict3D](https://docs.racket-lang.org/pict3d/index.html?q=pict3d) 'rectangle' matching the dimensions of the material. Then, we tessellate it. Then, we call displace with flomap-ref on our most recent flomap. Rinse and repeat for complete toolpath simulation. I'm not sure how displace will behave on transparent points.
     * Simplest implementation would be 'offline' rendering with a software ray tracer
-*Job sheets
-*Help and documentation
+* Job sheets
+* Help and documentation
